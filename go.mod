@@ -4,7 +4,7 @@ go 1.27.3
 
 require (
 	github.com/google/certificate-transparency-go v1.5.0
-	golang.org/x/crypto v0.61.0
+	golang.org/x/crypto v0.62.0
 	paepcke.de/reportstyle v0.1.29
 )
 
